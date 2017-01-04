@@ -19,8 +19,12 @@ All samples are located in /afs/hephy.at/data/dspitzbart01/cmgTuples/
 
 
 **DM MC**
+* postProcessed_80X_v27/dilepTiny/
+
+ Newly processed, including mcMatchId and mcMatchAny
+
 * postProcessed_80X_v12/dilepTiny/
 
- I didn't process DM samples yet, these are still old ones
+ Old processing from Robert
 
 
