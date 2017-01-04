@@ -15,7 +15,7 @@ All samples are located in /afs/hephy.at/data/dspitzbart01/cmgTuples/
 **T2tt MC**
 * postProcessed_80X_v26/dilepTiny/
 
- One masspoint still running, started processing yesterday
+ One masspoint still running, started processing 3rd of Jan. 
 
 
 **DM MC**
