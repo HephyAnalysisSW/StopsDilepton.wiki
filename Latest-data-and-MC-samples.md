@@ -13,9 +13,13 @@ All samples are located in /afs/hephy.at/data/dspitzbart01/cmgTuples/
 
 
 **T2tt MC**
+* postProcessed_80X_v28/dilepTiny/
+
+ Complete, including mcMatchId and mcMatchAny
+
 * postProcessed_80X_v26/dilepTiny/
 
- One masspoint still running, started processing 3rd of Jan. 
+ Some masspoints missing due to memory leaks in post-processing. Will be deleted if no objections.
 
  Including mcMatchId
 
@@ -27,5 +31,4 @@ All samples are located in /afs/hephy.at/data/dspitzbart01/cmgTuples/
 * postProcessed_80X_v12/dilepTiny/
 
  Old processing from Robert
-
 
