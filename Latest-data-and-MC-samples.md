@@ -9,7 +9,7 @@ All samples are located in /afs/hephy.at/data/dspitzbart01/cmgTuples/
 
  Postprocessing from Jan 10th
 
-* postProcessed_80X_v26/dilep/
+* postProcessed_80X_v26/trilep/
 
  Running...
 
