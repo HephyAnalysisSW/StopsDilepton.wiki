@@ -5,6 +5,13 @@ All samples are located in /afs/hephy.at/data/dspitzbart01/cmgTuples/
 
  Nothing changed since Dec 16th
 
+* postProcessed_80X_v26/dilep/
+
+ Postprocessing from Jan 10th
+
+* postProcessed_80X_v26/dilep/
+
+ Running...
 
 **background MC**
 * postProcessed_80X_v23/dilepTiny/
@@ -12,6 +19,10 @@ All samples are located in /afs/hephy.at/data/dspitzbart01/cmgTuples/
  Has complete powheg ttjets samples since Dec 22nd, mcMatchId should be included
 
 * postProcessed_80X_v26/dilep/
+
+ Completed
+
+* postProcessed_80X_v26/trilep/
 
  Completed
 
