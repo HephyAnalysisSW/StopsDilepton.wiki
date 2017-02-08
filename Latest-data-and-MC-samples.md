@@ -36,13 +36,6 @@ All samples are located in /afs/hephy.at/data/dspitzbart01/cmgTuples/
 
 * postProcessed_80X_v28/dilep/
 
- Running...
-
-* postProcessed_80X_v26/dilepTiny/
-
- Some masspoints missing due to memory leaks in post-processing. Will be deleted if no objections.
-
- Including mcMatchId
 
 **DM MC**
 * postProcessed_80X_v27/dilepTiny/
