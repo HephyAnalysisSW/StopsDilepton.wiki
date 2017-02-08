@@ -11,7 +11,9 @@ All samples are located in /afs/hephy.at/data/dspitzbart01/cmgTuples/
 
 * postProcessed_80X_v26/trilep/
 
- Running...
+* postProcessed_80X_v30/dilepTiny
+
+ Postprocessing from Feb 8th, new b-tag WP (0.8484)
 
 **background MC**
 * postProcessed_80X_v23/dilepTiny/
@@ -20,11 +22,12 @@ All samples are located in /afs/hephy.at/data/dspitzbart01/cmgTuples/
 
 * postProcessed_80X_v26/dilep/
 
- Completed
-
 * postProcessed_80X_v26/trilep/
 
- Completed
+* postProcessed_80X_v30/dilepTiny/
+
+ Summer16/Moriond17
+ Postprocessing from Feb 8th, new b-tag WP (0.8484), updated leptonSF, btagSF, triggerSF, pileup-reweighting
 
 **T2tt MC**
 * postProcessed_80X_v28/dilepTiny/
