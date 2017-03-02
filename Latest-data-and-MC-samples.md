@@ -8,7 +8,7 @@
 
 **background MC**
 
-* /afs/hephy.at/data/dspitzbart02/cmgTuples/postProcessed_80X_v35
+* /afs/hephy.at/data/dspitzbart02/cmgTuples/postProcessed_80X_v35/dilepTiny
 
  Latest MC production with all SFs applied, incl tracking
 
@@ -20,7 +20,7 @@
  Postprocessing from Feb 8th, new b-tag WP (0.8484), updated leptonSF, btagSF, triggerSF, pileup-reweighting
 
 **SUSY MC**
-* /afs/hephy.at/data/dspitzbart02/cmgTuples/postProcessed_80X_v35
+* /afs/hephy.at/data/dspitzbart02/cmgTuples/postProcessed_80X_v35/dilepTiny
 
  Running
 
