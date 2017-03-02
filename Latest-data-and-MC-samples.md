@@ -1,47 +1,34 @@
-All samples are located in /afs/hephy.at/data/dspitzbart01/cmgTuples/
+
 
 **data**
-* postProcessed_80X_v22/dilepTiny/
+* /afs/hephy.at/data/rschoefbeck02/cmgTuples/postProcessed_80X_v31/
 
- Nothing changed since Dec 16th
+ re-miniAOD, all dilep(Tiny) and trilep skims
 
-* postProcessed_80X_v26/dilep/
-
- Postprocessing from Jan 10th
-
-* postProcessed_80X_v26/trilep/
-
-* postProcessed_80X_v30/dilepTiny
-
- Postprocessing from Feb 8th, new b-tag WP (0.8484)
 
 **background MC**
-* postProcessed_80X_v23/dilepTiny/
 
- Has complete powheg ttjets samples since Dec 22nd, mcMatchId should be included
+* /afs/hephy.at/data/dspitzbart02/cmgTuples/postProcessed_80X_v35
 
-* postProcessed_80X_v26/dilep/
+ Latest MC production with all SFs applied, incl tracking
 
-* postProcessed_80X_v26/trilep/
+* /afs/hephy.at/data/dspitzbart01/cmgTuples/postProcessed_80X_v30
+* /afs/hephy.at/data/dspitzbart02/cmgTuples/postProcessed_80X_v30
 
-* postProcessed_80X_v30/dilepTiny/
-
+ Used for pre-approval, not all final SFs applied but all skims available
  Summer16/Moriond17
  Postprocessing from Feb 8th, new b-tag WP (0.8484), updated leptonSF, btagSF, triggerSF, pileup-reweighting
 
-**T2tt MC**
-* postProcessed_80X_v28/dilepTiny/
+**SUSY MC**
+* /afs/hephy.at/data/dspitzbart02/cmgTuples/postProcessed_80X_v35
 
- Completed and checked, including mcMatchId and mcMatchAny
+ Running
 
-* postProcessed_80X_v28/dilep/
+* /afs/hephy.at/data/dspitzbart01/cmgTuples/postProcessed_80X_v30/dilepTiny/
 
+ used for pre-approval (see background MC)
 
 **DM MC**
-* postProcessed_80X_v27/dilepTiny/
+* /afs/hephy.at/data/dspitzbart02/cmgTuples/postProcessed_80X_v31/dilepTiny/
 
- Newly processed, including mcMatchId and mcMatchAny
-
-* postProcessed_80X_v12/dilepTiny/
-
- Old processing from Robert
+ Summer16/Moriond17, not yet checked
