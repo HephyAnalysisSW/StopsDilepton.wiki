@@ -29,6 +29,10 @@
  used for pre-approval (see background MC)
 
 **DM MC**
+* /afs/hephy.at/data/dspitzbart02/cmgTuples/postProcessed_80X_v35/dilepTiny/
+
+ Summer16/Moriond17, both inclusive and dilep samples, all SFs applied
+
 * /afs/hephy.at/data/dspitzbart02/cmgTuples/postProcessed_80X_v31/dilepTiny/
 
  Summer16/Moriond17, not yet checked
