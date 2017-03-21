@@ -22,7 +22,7 @@
 **SUSY MC**
 * /afs/hephy.at/data/dspitzbart02/cmgTuples/postProcessed_80X_v35/dilepTiny
 
- Running
+ All SF, used in approval
 
 * /afs/hephy.at/data/dspitzbart01/cmgTuples/postProcessed_80X_v30/dilepTiny/
 
